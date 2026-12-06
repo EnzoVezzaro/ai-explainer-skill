@@ -88,6 +88,12 @@ npm run test:e2e   # Playwright browser E2E
 
 All external content is untrusted. The system uses restrictive URL validation, explicit authorization for consequential operations, evidence labeling (`spoken`/`visible`/`description`/`external-doc`/`inference`), and honest verification (never claims unexecuted reproduction). No credentials are stored in generated skills.
 
+## Sponsor
+
+Sponsoring AI Explainer Skill helps maintain the skill and test its documentation examples. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## License
 
 MIT
