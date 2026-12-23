@@ -97,3 +97,7 @@ Sponsoring AI Explainer Skill helps maintain the skill and test its documentatio
 ## License
 
 MIT
+
+## Learning from YouTube
+
+[YouTube learning workflow](docs/YOUTUBE-LEARNING.md): evidence-first creator research, original experiments and quality checks.
